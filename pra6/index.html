@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderGo | Explore the World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">Wander<span>Go</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#destinations">Destinations</a>
+      <a href="#packages">Packages</a>
+      <a href="#saved">Saved trips <span id="saved-count" class="count">0</span></a>
+    </nav>
+    <button id="theme-toggle" class="theme-button" type="button">☾ Theme</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+        <h1>Find your next<br><span>great escape.</span></h1>
+        <p class="hero-copy">Discover beautiful places, compare travel ideas and save the trips you love.</p>
+        <a class="primary-button" href="#destinations">Explore destinations</a>
+      </div>
+      <div class="hero-note">
+        <span class="note-icon">✈</span>
+        <div><strong>Travel more. Worry less.</strong><small>Make memories around the world.</small></div>
+      </div>
+    </section>
+
+    <section class="offer-strip">
+      <div><span class="offer-tag">SPECIAL OFFER</span><strong id="offer-message">Plan your next trip and make every journey count!</strong></div>
+      <span id="offer-status" class="offer-status">New offers loading…</span>
+    </section>
+
+    <section id="destinations" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORE THE WORLD</p><h2>Popular destinations</h2></div>
+        <p class="muted">Choose a country to explore and save it to your trip list.</p>
+      </div>
+      <div class="search-row">
+        <input id="search-input" type="search" placeholder="Search country or region…">
+        <button id="search-button" class="primary-button">Search</button>
+        <button id="clear-button" class="secondary-button">Clear</button>
+      </div>
+      <p id="loading-message" class="loading-message">Loading destinations...</p>
+      <div id="destination-grid" class="destination-grid"></div>
+      <p id="error-message" class="error-message"></p>
+    </section>
+
+    <section id="packages" class="section package-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">TRAVEL IDEAS</p><h2>Featured tour packages</h2></div>
+        <p class="muted">Sample package ideas for your next holiday.</p>
+      </div>
+      <div class="package-grid">
+        <article class="package-card">
+          <div class="package-art art-beach">☀</div>
+          <div class="package-info">
+            <span class="package-label">BEACH ESCAPE</span>
+            <h3>Bali Getaway</h3>
+            <p>5 days · Beaches · Culture</p>
+            <strong>From ₹24,999</strong>
+          </div>
+        </article>
+        <article class="package-card">
+          <div class="package-art art-mountain">⌁</div>
+          <div class="package-info">
+            <span class="package-label">MOUNTAIN TRIP</span>
+            <h3>Swiss Adventure</h3>
+            <p>6 days · Mountains · Scenic trains</p>
+            <strong>From ₹69,999</strong>
+          </div>
+        </article>
+        <article class="package-card">
+          <div class="package-art art-city">▦</div>
+          <div class="package-info">
+            <span class="package-label">CITY DISCOVERY</span>
+            <h3>Dubai Explorer</h3>
+            <p>4 days · City · Shopping</p>
+            <strong>From ₹34,999</strong>
+          </div>
+        </article>
+      </div>
+      <p class="fine-print">Package names and prices are sample demonstration content.</p>
+    </section>
+
+    <section id="saved" class="section saved-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR SHORTLIST</p><h2>Saved destinations</h2></div>
+        <p class="muted">Your saved destinations stay here when you reopen this browser.</p>
+      </div>
+      <div id="saved-list" class="saved-list">
+        <p class="muted">You have not saved any destinations yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#">Wander<span>Go</span></a>
+    <p>Explore more. Discover better. Travel happy.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
