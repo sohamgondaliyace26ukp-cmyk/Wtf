@@ -1,0 +1,226 @@
+/* WTF mini project - Student Report Card */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #eef2f6;
+  color: #2c3e50;
+  margin: 0;
+}
+
+/* header and navigation */
+header {
+  background-color: #1f3a5f;
+  color: white;
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 4px solid #2980b9;
+}
+
+h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-left: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+nav a:hover {
+  background-color: #2980b9;
+}
+
+/* main layout */
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* box model: padding, border, margin */
+section, aside {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #d5dde5;
+  border-top: 5px solid #2980b9;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* form takes 2 columns, history takes 1, report takes the full row */
+#formSection {
+  grid-column: span 2;
+}
+
+#resultSection {
+  grid-column: span 3;
+  border-top-color: #27ae60;
+}
+
+/* name, email and mobile side by side */
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+/* tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #1f3a5f;
+  color: white;
+  padding: 8px;
+  text-align: left;
+}
+
+td {
+  padding: 6px;
+  border-bottom: 1px solid #d5dde5;
+}
+
+.reportTable {
+  background-color: white;
+  margin: 10px 0;
+}
+
+h2 {
+  color: #1f3a5f;
+  margin-top: 0;
+}
+
+/* form styling */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 9px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border: 1px solid #b8c4d0;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2980b9;
+  box-shadow: 0 0 4px #2980b9;
+}
+
+.error {
+  color: #c0392b;
+  font-size: 13px;
+  margin: 3px 0 0 0;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1c5a85;
+}
+
+/* reset buttons are grey */
+#resetBtn {
+  background-color: #7f8c8d;
+}
+
+#resetBtn:hover {
+  background-color: #5f6b6c;
+}
+
+/* result boxes */
+#result {
+  padding: 15px;
+  border-radius: 5px;
+  background-color: #ecf0f1;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+/* history list items */
+#historyList {
+  padding-left: 20px;
+}
+
+#historyList li {
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+#historyList li:hover {
+  color: #c0392b;
+  text-decoration: line-through;
+}
+
+footer {
+  background-color: #1f3a5f;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+/* MEDIA QUERY: for tablet and mobile screens */
+@media (max-width: 800px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  #formSection, #resultSection {
+    grid-column: span 1;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+  }
+
+  #subjectTable input {
+    padding: 5px;
+  }
+
+  header {
+    flex-direction: column;
+  }
+
+  nav ul {
+    margin-top: 10px;
+  }
+
+  nav li {
+    margin: 0 6px;
+  }
+}

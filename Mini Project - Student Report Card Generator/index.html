@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Your Name">
+  <meta name="description" content="Student report card: attendance and marks together">
+  <title>Student Report Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Student Report Card</h1>
+    <nav>
+      <ul>
+        <li><a href="#formSection">Enter Details</a></li>
+        <li><a href="#resultSection">Report</a></li>
+        <li><a href="#historySection">History</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="formSection">
+      <h2>Student and Subject Details</h2>
+
+      <form id="myForm">
+        <div class="details">
+          <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+            <p class="error" id="nameError"></p>
+          </div>
+
+          <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <p class="error" id="emailError"></p>
+          </div>
+
+          <div>
+            <label for="mobile">Mobile Number:</label>
+            <input type="text" id="mobile" placeholder="10 digit number" maxlength="10" required>
+            <p class="error" id="mobileError"></p>
+          </div>
+        </div>
+
+        <h3>Subjects</h3>
+        <p>For each subject, enter the classes and the marks (out of 100).</p>
+
+        <table id="subjectTable">
+          <tr>
+            <th>Subject</th>
+            <th>Classes Attended</th>
+            <th>Total Classes</th>
+            <th>Marks (out of 100)</th>
+          </tr>
+          <tr>
+            <td>Maths</td>
+            <td><input type="number" id="att1" placeholder="e.g. 30" required></td>
+            <td><input type="number" id="tot1" placeholder="e.g. 40" required></td>
+            <td><input type="number" id="mark1" placeholder="e.g. 78" required></td>
+          </tr>
+          <tr>
+            <td>Physics</td>
+            <td><input type="number" id="att2" placeholder="e.g. 28" required></td>
+            <td><input type="number" id="tot2" placeholder="e.g. 40" required></td>
+            <td><input type="number" id="mark2" placeholder="e.g. 65" required></td>
+          </tr>
+          <tr>
+            <td>English</td>
+            <td><input type="number" id="att3" placeholder="e.g. 35" required></td>
+            <td><input type="number" id="tot3" placeholder="e.g. 40" required></td>
+            <td><input type="number" id="mark3" placeholder="e.g. 82" required></td>
+          </tr>
+          <tr>
+            <td>Programming</td>
+            <td><input type="number" id="att4" placeholder="e.g. 32" required></td>
+            <td><input type="number" id="tot4" placeholder="e.g. 40" required></td>
+            <td><input type="number" id="mark4" placeholder="e.g. 90" required></td>
+          </tr>
+        </table>
+        <p class="error" id="subjectError"></p>
+
+        <button type="submit" id="calcBtn">Generate Report</button>
+        <button type="button" id="resetBtn">Reset</button>
+      </form>
+    </section>
+
+    <aside id="historySection">
+      <h2>History</h2>
+      <p>Click on an item to remove it.</p>
+      <ul id="historyList"></ul>
+    </aside>
+
+    <section id="resultSection">
+      <h2>Report</h2>
+      <div id="result">Report will be shown here.</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>ITUS102 Web Technology Framework | CHARUSAT</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
